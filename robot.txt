@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://carlosmiquelarena.github.io/home-cleaning/homecleaning-dripfeed-index.xml
